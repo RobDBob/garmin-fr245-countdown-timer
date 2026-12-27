@@ -15,6 +15,7 @@ class CountdownTimerView extends WatchUi.View {
     hidden const MAX_SECONDS = 600;
 
     hidden var mState = STATE_STOPPED;
+    hidden var mDurationSeconds = DEFAULT_SECONDS;
     hidden var mSecondsRemaining = DEFAULT_SECONDS;
     hidden var mTickTimer;
 
@@ -123,11 +124,15 @@ class CountdownTimerView extends WatchUi.View {
         } else if (newValue > MAX_SECONDS) {
             newValue = MAX_SECONDS;
         }
+        mDurationSeconds = newValue;
         mSecondsRemaining = newValue;
         WatchUi.requestUpdate();
     }
 
     function startCountdown() {
+        if (mState == STATE_STOPPED) {
+            mSecondsRemaining = mDurationSeconds;
+        }
         mState = STATE_RUNNING;
         startTickTimer();
         WatchUi.requestUpdate();
@@ -141,7 +146,7 @@ class CountdownTimerView extends WatchUi.View {
 
     // Reset and continue without interrupting the active countdown.
     function resetAndContinue() {
-        mSecondsRemaining = DEFAULT_SECONDS;
+        mSecondsRemaining = mDurationSeconds;
         if (mState != STATE_RUNNING) {
             mState = STATE_RUNNING;
             startTickTimer();
@@ -171,7 +176,7 @@ class CountdownTimerView extends WatchUi.View {
             playShortBuzz();
         } else if (mSecondsRemaining == 0) {
             playLongBuzz();
-            mSecondsRemaining = DEFAULT_SECONDS;
+            mSecondsRemaining = mDurationSeconds;
         }
 
         WatchUi.requestUpdate();
@@ -184,7 +189,7 @@ class CountdownTimerView extends WatchUi.View {
         }
     }
 
-    // The longer completion vibration is followed by the automatic 60s loop.
+    // The longer completion vibration is followed by the next countdown.
     hidden function playLongBuzz() {
         if (Attention has :vibrate) {
             Attention.vibrate([new Attention.VibeProfile(100, 500)]);

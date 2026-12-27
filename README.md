@@ -4,12 +4,12 @@ A Connect IQ watch app for the Garmin Forerunner 245 (`fr245`).
 
 ## Features
 
-- Starts at 1:00 and displays the remaining time as `M:SS`.
+- Starts at 1:00 by default and displays the remaining time as `M:SS`.
 - Press START to start, pause, or resume the countdown.
-- While running, hold START for about 800 ms to reset to 1:00 and continue.
-- While stopped or paused, UP and DOWN adjust the time by 10 seconds, from 10 seconds to 10 minutes.
+- While running, hold START for about 800 ms to reset to the selected duration and continue.
+- While stopped or paused, UP and DOWN adjust the selected duration by 10 seconds, from 10 seconds to 10 minutes.
 - Gives short vibrations at 2 and 1 seconds, then a longer vibration at zero.
-- Automatically restarts at 1:00 after reaching zero.
+- Automatically restarts at the selected duration after reaching zero.
 
 ## Build
 
