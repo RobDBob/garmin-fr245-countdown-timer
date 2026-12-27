@@ -1,0 +1,78 @@
+[ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Application,1,13,24]; ]
+using Toybox.Application;
+[ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 3; @symbol_classdef = [CountdownTimerApp,3,6,23]; @symbol_extends<0> = [Application,3,32,43]; @symbol_extends<1> = [AppBase,3,44,51]; ]
+class CountdownTimerApp extends Application.AppBase {
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 5; @position = 15; @symbol_vardef = [mView,5,15,20]; ]
+    protected
+    var mView;
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; ]
+    function initialize() as Void {
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_7_26_9_4_start:
+[ "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" 8 8 ]
+        symbol [ AppBase %tmp.2 8 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 8 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_7_26_9_4_stop:
+    }
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 12; @symbol_functiondef = [getInitialView,12,13,27]; ]
+    function getInitialView() {
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_12_30_15_4_start:
+[ "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" 13 8 ]
+        symbol [ CountdownTimerView %tmp.4 13 20 38 ];
+        %tmp.4 = getv ? :CountdownTimerView;
+        %tmp.1 = newc %tmp.4 ();
+        symbol [ mView ? 13 8 13 ];
+        putv self :mView %tmp.1;
+[ "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" 14 8 ]
+        %tmp.5 = newa 2;
+        symbol [ mView %tmp.7 14 17 22 ];
+        %tmp.7 = getv ? :mView;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 0 %tmp.7;
+        symbol [ CountdownTimerDelegate %tmp.13 14 28 50 ];
+        %tmp.13 = getv ? :CountdownTimerDelegate;
+        symbol [ mView %tmp.15 14 51 56 ];
+        %tmp.15 = getv ? :mView;
+        %tmp.10 = newc %tmp.13 (%tmp.15);
+        %tmp.16 = dup %tmp.9;
+        %tmp.17 = aputv %tmp.16 1 %tmp.10;
+        ret %tmp.17;
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_12_30_15_4_stop:
+    }
+    [ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 18; @symbol_functiondef = [onStop,18,13,19]; @symbol_param<0> = [state,18,20,25]; ]
+    function onStop(state) {
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_18_27_22_4_start:
+[ "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" 19 8 ]
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_8_21_8_if_stmt:
+        symbol [ mView %tmp.2 19 12 17 ];
+        %tmp.2 = getv ? :mView;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_8_21_8_if_end;
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_8_21_8_if_true:
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_27_21_8_start:
+[ "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" 20 12 ]
+        symbol [ mView %tmp.6 20 12 17 ];
+        %tmp.6 = getv ? :mView;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        symbol [ onExit %tmp.8 20 18 24 ];
+        %tmp.8 = getv function %tmp.7 :onExit;
+        invoke %tmp.7 %tmp.8();
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_27_21_8_stop:
+        goto @_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_8_21_8_if_end;
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_19_8_21_8_if_end:
+_home_bob_Repos_garmin_timer_source_CountdownTimerApp_mc_18_27_22_4_stop:
+    }
+}
+[ @file = "/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc"; @line = 1; ]
+<init> {
+}

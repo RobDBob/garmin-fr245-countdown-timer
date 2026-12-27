@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/home/bob/Repos/garmin-timer/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="1" lineNum="7" parent="globals/CountdownTimerView" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="2" lineNum="5" parent="globals/CountdownTimerDelegate" pc="268435479" symbol="&lt;init&gt;"/>
+        <entry filename="/home/bob/Repos/garmin-timer/bin/gen/006-B3076-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435498" symbol="&lt;init&gt;"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="4" lineNum="3" parent="globals/CountdownTimerApp" pc="268435522" symbol="&lt;init&gt;"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="161" parent="globals/CountdownTimerView" pc="268435541" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="162" parent="globals/CountdownTimerView" pc="268435543" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="163" parent="globals/CountdownTimerView" pc="268435560" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="166" parent="globals/CountdownTimerView" pc="268435564" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="167" parent="globals/CountdownTimerView" pc="268435581" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="170" parent="globals/CountdownTimerView" pc="268435603" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="171" parent="globals/CountdownTimerView" pc="268435637" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="172" parent="globals/CountdownTimerView" pc="268435652" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="173" parent="globals/CountdownTimerView" pc="268435669" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="174" parent="globals/CountdownTimerView" pc="268435681" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="5" lineNum="177" parent="globals/CountdownTimerView" pc="268435697" symbol="onTick"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="6" lineNum="95" parent="globals/CountdownTimerView" pc="268435714" symbol="onExit"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="6" lineNum="96" parent="globals/CountdownTimerView" pc="268435716" symbol="onExit"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="7" lineNum="136" parent="globals/CountdownTimerView" pc="268435729" symbol="pauseCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="7" lineNum="137" parent="globals/CountdownTimerView" pc="268435731" symbol="pauseCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="7" lineNum="138" parent="globals/CountdownTimerView" pc="268435744" symbol="pauseCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="7" lineNum="139" parent="globals/CountdownTimerView" pc="268435756" symbol="pauseCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="8" lineNum="152" parent="globals/CountdownTimerView" pc="268435773" symbol="startTickTimer"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="8" lineNum="153" parent="globals/CountdownTimerView" pc="268435775" symbol="startTickTimer"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="8" lineNum="154" parent="globals/CountdownTimerView" pc="268435787" symbol="startTickTimer"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="9" lineNum="188" parent="globals/CountdownTimerView" pc="268435829" symbol="playLongBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="9" lineNum="189" parent="globals/CountdownTimerView" pc="268435831" symbol="playLongBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="9" lineNum="190" parent="globals/CountdownTimerView" pc="268435846" symbol="playLongBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="10" lineNum="110" parent="globals/CountdownTimerView" pc="268435916" symbol="isRunning"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="10" lineNum="111" parent="globals/CountdownTimerView" pc="268435918" symbol="isRunning"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="11" lineNum="130" parent="globals/CountdownTimerView" pc="268435933" symbol="startCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="11" lineNum="131" parent="globals/CountdownTimerView" pc="268435935" symbol="startCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="11" lineNum="132" parent="globals/CountdownTimerView" pc="268435948" symbol="startCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="11" lineNum="133" parent="globals/CountdownTimerView" pc="268435960" symbol="startCountdown"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="12" lineNum="27" parent="globals/CountdownTimerView" pc="268435977" symbol="onHide"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="12" lineNum="28" parent="globals/CountdownTimerView" pc="268435979" symbol="onHide"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="13" lineNum="157" parent="globals/CountdownTimerView" pc="268435992" symbol="stopTickTimer"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="13" lineNum="158" parent="globals/CountdownTimerView" pc="268435994" symbol="stopTickTimer"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="14" lineNum="31" parent="globals/CountdownTimerView" pc="268436013" symbol="onShow"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="14" lineNum="32" parent="globals/CountdownTimerView" pc="268436015" symbol="onShow"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="14" lineNum="33" parent="globals/CountdownTimerView" pc="268436032" symbol="onShow"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="15" lineNum="99" parent="globals/CountdownTimerView" pc="268436048" symbol="formatTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="15" lineNum="100" parent="globals/CountdownTimerView" pc="268436052" symbol="formatTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="15" lineNum="101" parent="globals/CountdownTimerView" pc="268436062" symbol="formatTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="15" lineNum="102" parent="globals/CountdownTimerView" pc="268436072" symbol="formatTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="15" lineNum="103" parent="globals/CountdownTimerView" pc="268436107" symbol="formatTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="115" parent="globals/CountdownTimerView" pc="268436128" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="116" parent="globals/CountdownTimerView" pc="268436132" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="117" parent="globals/CountdownTimerView" pc="268436149" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="120" parent="globals/CountdownTimerView" pc="268436153" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="121" parent="globals/CountdownTimerView" pc="268436166" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="122" parent="globals/CountdownTimerView" pc="268436177" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="123" parent="globals/CountdownTimerView" pc="268436187" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="124" parent="globals/CountdownTimerView" pc="268436198" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="126" parent="globals/CountdownTimerView" pc="268436208" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="16" lineNum="127" parent="globals/CountdownTimerView" pc="268436218" symbol="adjustTime"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="17" lineNum="181" parent="globals/CountdownTimerView" pc="268436235" symbol="playShortBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="17" lineNum="182" parent="globals/CountdownTimerView" pc="268436237" symbol="playShortBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="17" lineNum="183" parent="globals/CountdownTimerView" pc="268436252" symbol="playShortBuzz"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="143" parent="globals/CountdownTimerView" pc="268436322" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="144" parent="globals/CountdownTimerView" pc="268436324" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="145" parent="globals/CountdownTimerView" pc="268436337" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="146" parent="globals/CountdownTimerView" pc="268436354" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="147" parent="globals/CountdownTimerView" pc="268436367" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="18" lineNum="149" parent="globals/CountdownTimerView" pc="268436382" symbol="resetAndContinue"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="19" lineNum="106" parent="globals/CountdownTimerView" pc="268436399" symbol="getState"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="19" lineNum="107" parent="globals/CountdownTimerView" pc="268436401" symbol="getState"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="20" lineNum="21" parent="globals/CountdownTimerView" pc="268436410" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="20" lineNum="22" parent="globals/CountdownTimerView" pc="268436412" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="20" lineNum="23" parent="globals/CountdownTimerView" pc="268436430" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="38" parent="globals/CountdownTimerView" pc="268436465" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="39" parent="globals/CountdownTimerView" pc="268436469" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="40" parent="globals/CountdownTimerView" pc="268436482" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="42" parent="globals/CountdownTimerView" pc="268436495" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="43" parent="globals/CountdownTimerView" pc="268436517" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="47" parent="globals/CountdownTimerView" pc="268436529" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="48" parent="globals/CountdownTimerView" pc="268436546" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="49" parent="globals/CountdownTimerView" pc="268436553" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="50" parent="globals/CountdownTimerView" pc="268436563" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="51" parent="globals/CountdownTimerView" pc="268436580" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="52" parent="globals/CountdownTimerView" pc="268436587" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="54" parent="globals/CountdownTimerView" pc="268436597" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="55" parent="globals/CountdownTimerView" pc="268436604" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="58" parent="globals/CountdownTimerView" pc="268436611" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="59" parent="globals/CountdownTimerView" pc="268436630" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="67" parent="globals/CountdownTimerView" pc="268436676" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="68" parent="globals/CountdownTimerView" pc="268436698" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="76" parent="globals/CountdownTimerView" pc="268436755" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="78" parent="globals/CountdownTimerView" pc="268436777" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="79" parent="globals/CountdownTimerView" pc="268436794" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="80" parent="globals/CountdownTimerView" pc="268436804" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="81" parent="globals/CountdownTimerView" pc="268436821" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="83" parent="globals/CountdownTimerView" pc="268436831" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerView.mc" id="21" lineNum="85" parent="globals/CountdownTimerView" pc="268436838" symbol="onUpdate"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="22" lineNum="67" parent="globals/CountdownTimerDelegate" pc="268436885" symbol="onHoldThreshold"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="22" lineNum="68" parent="globals/CountdownTimerDelegate" pc="268436887" symbol="onHoldThreshold"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="22" lineNum="69" parent="globals/CountdownTimerDelegate" pc="268436907" symbol="onHoldThreshold"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="22" lineNum="70" parent="globals/CountdownTimerDelegate" pc="268436917" symbol="onHoldThreshold"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="23" lineNum="74" parent="globals/CountdownTimerDelegate" pc="268436939" symbol="handleShortStart"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="23" lineNum="75" parent="globals/CountdownTimerDelegate" pc="268436941" symbol="handleShortStart"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="23" lineNum="76" parent="globals/CountdownTimerDelegate" pc="268436961" symbol="handleShortStart"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="23" lineNum="78" parent="globals/CountdownTimerDelegate" pc="268436982" symbol="handleShortStart"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="24" lineNum="63" parent="globals/CountdownTimerDelegate" pc="268437001" symbol="isStartKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="24" lineNum="64" parent="globals/CountdownTimerDelegate" pc="268437003" symbol="isStartKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="50" parent="globals/CountdownTimerDelegate" pc="268437026" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="51" parent="globals/CountdownTimerDelegate" pc="268437028" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="52" parent="globals/CountdownTimerDelegate" pc="268437054" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="55" parent="globals/CountdownTimerDelegate" pc="268437060" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="56" parent="globals/CountdownTimerDelegate" pc="268437078" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="57" parent="globals/CountdownTimerDelegate" pc="268437090" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="25" lineNum="59" parent="globals/CountdownTimerDelegate" pc="268437105" symbol="onKeyReleased"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="26" lineNum="13" parent="globals/CountdownTimerDelegate" pc="268437108" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="26" lineNum="14" parent="globals/CountdownTimerDelegate" pc="268437110" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="26" lineNum="15" parent="globals/CountdownTimerDelegate" pc="268437128" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="26" lineNum="16" parent="globals/CountdownTimerDelegate" pc="268437138" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="20" parent="globals/CountdownTimerDelegate" pc="268437173" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="21" parent="globals/CountdownTimerDelegate" pc="268437177" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="22" parent="globals/CountdownTimerDelegate" pc="268437190" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="23" parent="globals/CountdownTimerDelegate" pc="268437201" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="24" parent="globals/CountdownTimerDelegate" pc="268437224" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="25" parent="globals/CountdownTimerDelegate" pc="268437230" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="26" parent="globals/CountdownTimerDelegate" pc="268437241" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="27" parent="globals/CountdownTimerDelegate" pc="268437264" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="28" parent="globals/CountdownTimerDelegate" pc="268437270" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="30" parent="globals/CountdownTimerDelegate" pc="268437286" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="27" lineNum="33" parent="globals/CountdownTimerDelegate" pc="268437292" symbol="onKey"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="37" parent="globals/CountdownTimerDelegate" pc="268437295" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="38" parent="globals/CountdownTimerDelegate" pc="268437297" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="39" parent="globals/CountdownTimerDelegate" pc="268437323" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="42" parent="globals/CountdownTimerDelegate" pc="268437329" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="43" parent="globals/CountdownTimerDelegate" pc="268437339" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="44" parent="globals/CountdownTimerDelegate" pc="268437359" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerDelegate.mc" id="28" lineNum="46" parent="globals/CountdownTimerDelegate" pc="268437403" symbol="onKeyPressed"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="29" lineNum="12" parent="globals/CountdownTimerApp" pc="268437406" symbol="getInitialView"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="29" lineNum="13" parent="globals/CountdownTimerApp" pc="268437408" symbol="getInitialView"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="29" lineNum="14" parent="globals/CountdownTimerApp" pc="268437438" symbol="getInitialView"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="30" lineNum="7" parent="globals/CountdownTimerApp" pc="268437499" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="30" lineNum="8" parent="globals/CountdownTimerApp" pc="268437501" symbol="initialize"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="31" lineNum="18" parent="globals/CountdownTimerApp" pc="268437520" symbol="onStop"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="31" lineNum="19" parent="globals/CountdownTimerApp" pc="268437522" symbol="onStop"/>
+        <entry filename="/home/bob/Repos/garmin-timer/source/CountdownTimerApp.mc" id="31" lineNum="20" parent="globals/CountdownTimerApp" pc="268437535" symbol="onStop"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8" method="true" symbol="adjustTime"/>
+        <entry id="10" method="true" symbol="isRunning"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="14" method="true" symbol="onExit"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="27" symbol="mView"/>
+        <entry id="8389554" method="true" symbol="onKeyReleased"/>
+        <entry field="true" id="30" symbol="AppName"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="9" method="true" symbol="formatTime"/>
+        <entry id="23" method="true" symbol="handleShortStart"/>
+        <entry id="17" method="true" symbol="playLongBuzz"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="13" symbol="mTickTimer"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389553" method="true" symbol="onKeyPressed"/>
+        <entry id="18" method="true" symbol="playShortBuzz"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="21" method="true" symbol="startTickTimer"/>
+        <entry id="8388987" method="true" symbol="vibrate"/>
+        <entry id="5" object="true" symbol="CountdownTimerApp"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="20" method="true" symbol="startCountdown"/>
+        <entry field="true" id="11" symbol="mSecondsRemaining"/>
+        <entry field="true" id="25" symbol="mHoldTimer"/>
+        <entry id="22" method="true" symbol="stopTickTimer"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="6" object="true" symbol="CountdownTimerDelegate"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="29" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="16" method="true" symbol="pauseCountdown"/>
+        <entry id="28" method="true" symbol="onHoldThreshold"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="12" symbol="mState"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="15" method="true" symbol="onTick"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="26" symbol="mLongPressHandled"/>
+        <entry id="8389902" method="true" symbol="getState"/>
+        <entry id="19" method="true" symbol="resetAndContinue"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry id="7" object="true" symbol="CountdownTimerView"/>
+        <entry id="24" method="true" symbol="isStartKey"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry id="8388636" module="true" symbol="Attention"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268436127" name="totalSeconds" stackId="1" startPc="268436048"/>
+        <entry endPc="268436127" name="minutes" stackId="2" startPc="268436052"/>
+        <entry endPc="268436127" name="seconds" stackId="3" startPc="268436052"/>
+        <entry endPc="268436127" name="secondsText" stackId="4" startPc="268436052"/>
+        <entry arg="true" endPc="268436234" name="delta" stackId="1" startPc="268436128"/>
+        <entry endPc="268436233" name="newValue" stackId="2" startPc="268436132"/>
+        <entry arg="true" endPc="268436884" name="dc" stackId="1" startPc="268436465"/>
+        <entry endPc="268436883" name="width" stackId="2" startPc="268436469"/>
+        <entry endPc="268436883" name="height" stackId="3" startPc="268436469"/>
+        <entry endPc="268436883" name="stateText" stackId="4" startPc="268436469"/>
+        <entry endPc="268436883" name="stateColor" stackId="5" startPc="268436469"/>
+        <entry endPc="268436883" name="hint" stackId="6" startPc="268436469"/>
+        <entry arg="true" endPc="268437025" name="key" stackId="1" startPc="268437001"/>
+        <entry arg="true" endPc="268437107" name="keyEvent" stackId="1" startPc="268437026"/>
+        <entry arg="true" endPc="268437172" name="view" stackId="1" startPc="268437108"/>
+        <entry arg="true" endPc="268437294" name="keyEvent" stackId="1" startPc="268437173"/>
+        <entry endPc="268437294" name="key" stackId="2" startPc="268437177"/>
+        <entry arg="true" endPc="268437405" name="keyEvent" stackId="1" startPc="268437295"/>
+        <entry arg="true" endPc="268437556" name="state" stackId="1" startPc="268437520"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B3076-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="55" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/CountdownTimerView" offset="126" parentId="globals" symbolId="CountdownTimerView" type="class"/>
+        <dataEntry label="globals/CountdownTimerDelegate" offset="325" parentId="globals" symbolId="CountdownTimerDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="444" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/CountdownTimerApp" offset="491" parentId="globals" symbolId="CountdownTimerApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="562" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="601" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435478" name="&lt;init&gt;" parent="CountdownTimerView" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435497" name="&lt;init&gt;" parent="CountdownTimerDelegate" startPc="268435479">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435521" name="&lt;init&gt;" parent="Rez" startPc="268435498">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435540" name="&lt;init&gt;" parent="CountdownTimerApp" startPc="268435522">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435713" name="onTick" parent="CountdownTimerView" startPc="268435541">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435728" name="onExit" parent="CountdownTimerView" startPc="268435714">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435772" name="pauseCountdown" parent="CountdownTimerView" startPc="268435729">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268435828" name="startTickTimer" parent="CountdownTimerView" startPc="268435773">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268435915" name="playLongBuzz" parent="CountdownTimerView" startPc="268435829">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435932" name="isRunning" parent="CountdownTimerView" startPc="268435916">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435976" name="startCountdown" parent="CountdownTimerView" startPc="268435933">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435991" name="onHide" parent="CountdownTimerView" startPc="268435977">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436012" name="stopTickTimer" parent="CountdownTimerView" startPc="268435992">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436047" name="onShow" parent="CountdownTimerView" startPc="268436013">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436127" name="formatTime" parent="CountdownTimerView" startPc="268436048">
+            <param id="totalSeconds"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436234" name="adjustTime" parent="CountdownTimerView" startPc="268436128">
+            <param id="delta"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436321" name="playShortBuzz" parent="CountdownTimerView" startPc="268436235">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436398" name="resetAndContinue" parent="CountdownTimerView" startPc="268436322">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436409" name="getState" parent="CountdownTimerView" startPc="268436399">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436464" name="initialize" parent="CountdownTimerView" startPc="268436410">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436884" name="onUpdate" parent="CountdownTimerView" startPc="268436465">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436938" name="onHoldThreshold" parent="CountdownTimerDelegate" startPc="268436885">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268437000" name="handleShortStart" parent="CountdownTimerDelegate" startPc="268436939">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268437025" name="isStartKey" parent="CountdownTimerDelegate" startPc="268437001">
+            <param id="key"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437107" name="onKeyReleased" parent="CountdownTimerDelegate" startPc="268437026">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437172" name="initialize" parent="CountdownTimerDelegate" startPc="268437108">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437294" name="onKey" parent="CountdownTimerDelegate" startPc="268437173">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437405" name="onKeyPressed" parent="CountdownTimerDelegate" startPc="268437295">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437498" name="getInitialView" parent="CountdownTimerApp" startPc="268437406">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437519" name="initialize" parent="CountdownTimerApp" startPc="268437499">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437556" name="onStop" parent="CountdownTimerApp" startPc="268437520">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

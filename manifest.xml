@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application
+        entry="CountdownTimerApp"
+        id="A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6"
+        type="watch-app"
+        launcherIcon="@Drawables.LauncherIcon"
+        name="@Strings.AppName"
+        minApiLevel="3.0.0">
+        <iq:products>
+            <iq:product id="fr245"/>
+        </iq:products>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
